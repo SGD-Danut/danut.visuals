@@ -433,7 +433,7 @@
                     <div class="row form-group">
                       <div class="col-md-6 mb-3 mb-md-0">
                         <label class="text-white" for="fname">Nume</label>
-                        <input type="text" name="name" id="fname" class="form-control">
+                        <input type="text" name="name" id="fname" class="form-control" placeholder="Numele tău" required>
                       </div>
                       <!-- <div class="col-md-6">
                         <label class="text-white" for="lname">Nume de familie</label>
@@ -445,7 +445,14 @@
                       
                       <div class="col-md-12">
                         <label class="text-white" for="email">Adresă de email</label> 
-                        <input type="email" name="email" id="email" class="form-control">
+                        <input type="email" name="email" id="email" class="form-control" placeholder="exemplu@email.com" required>
+                      </div>
+                    </div>
+
+                    <div class="row form-group">
+                      <div class="col-md-12">
+                        <label class="text-white" for="phone">Telefon (opțional)</label> 
+                        <input type="tel" name="phone" id="phone" class="form-control" placeholder="07xx xxx xxx">
                       </div>
                     </div>
 
@@ -460,7 +467,7 @@
                     <div class="row form-group mb-5">
                       <div class="col-md-12">
                         <label class="text-white" for="message">Mesaj</label> 
-                        <textarea name="message" id="message" cols="30" rows="7" class="form-control" placeholder="Scrie mesajul sau întrebarea ta aici..."></textarea>
+                        <textarea name="message" id="message" cols="30" rows="7" class="form-control" placeholder="Scrie mesajul sau întrebarea ta aici..." required></textarea>
                       </div>
                     </div>
 
